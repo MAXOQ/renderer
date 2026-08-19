@@ -1,2 +1,2 @@
 # renderer
-A basic 3D renderer writen in rust
+A basic 3D renderer written in rust
